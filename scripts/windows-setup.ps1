@@ -135,6 +135,13 @@ Install-Module PSReadLine -Repository PSGallery -Scope CurrentUser -Force
 
 # ----------------------------------------
 
+# Check for updates to Microsoft Store installed apps
+# store updates
+# Update Microsoft Store installed apps
+# store updates --apply
+
+# ----------------------------------------
+
 # Add scoop buckets
 scoop bucket add extras
 scoop bucket add versions
@@ -308,6 +315,7 @@ npm install --global npm
 npm install --global check-it-out
 # npm install --global del-cli
 npm install --global diff-so-fancy
+# npm install --global git-open
 npm install --global gitmoji-cli
 npm install --global npm-check-updates
 # npm install --global typescript
