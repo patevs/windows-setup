@@ -59,6 +59,12 @@ choco install Firefox
 # choco install visualstudio2026-workload-nativedesktop
 # choco install libreoffice-fresh
 
+# choco install geforce-experience
+# choco install gimp
+# choco install gotop
+# choco install rsvg-convert
+# choco install vlc.install
+
 # Install Desktop development with C++ workload
 # using Visual Studio Installer CLI
 # vs_buildtools.exe --quiet --wait --norestart ^
