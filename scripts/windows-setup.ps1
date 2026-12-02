@@ -326,6 +326,26 @@ npm install --global gitmoji-cli
 npm install --global npm-check-updates
 # npm install --global typescript
 
+# npm install --global emus
+# npm install --global expo-cli
+# npm install --global font-awesome-svg-png
+# npm install --global generator-typescript-react-lib
+# npm install --global git-split-diffs
+# npm install --global gtop
+# npm install --global licensed
+# npm install --global lighthouse
+# npm install --global monjs
+# npm install --global npm-check
+# npm install --global ntl
+# npm install --global open-cli
+# npm install --global pageres-cli
+# npm install --global public-ip-cli
+# npm install --global speed-test
+# npm install --global tiny-care-terminal
+# npm install --global typesync
+# npm install --global wifi-password-cli
+# npm install --global yo
+
 # ----------------------------------------
 
 # VS Code extensions
