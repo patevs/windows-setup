@@ -232,11 +232,13 @@ Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Console\Tru
 # ----------------------------------------
 
 # Console utilities
-scoop install terminal-icons
-scoop install lsd
 scoop install bat
+# scoop install glow
+# scoop install gping
 scoop install less
+scoop install lsd
 scoop install s
+scoop install terminal-icons
 # scoop install yazi
 
 # ----------------------------------------
@@ -284,22 +286,46 @@ scoop install flutter
 # scoop install rustup
 
 # Development tools
+# scoop install gradle
+# scoop install maven
 # scoop install msys2
 # scoop install mysql-workbench
 scoop install yarn
 
 # Git Tools
+# scoop install delta
 # scoop install diff-so-fancy
 # scoop install gh
 # scoop install hub
+# scoop install lazygit
+# scoop install onefetch
 
 # System Utilities
 scoop install bulk-crap-uninstaller
 scoop install snappy-driver-installer-origin
 
 # Applications
+# scoop install greenshot
+# scoop install harmonoid
 scoop install postman
 # scoop install libreoffice
+
+# azure-cli
+# bottom
+# cpufetch
+# duf
+# dust
+# fd
+# ffmpeg
+# fvm
+# imagemagick
+# jq
+# macchina
+# musikcube
+# mysql-lts
+# neovim
+# pipes-rs
+# pnpm
 
 # ----------------------------------------
 
