@@ -54,10 +54,20 @@ choco install git.install
 choco install Firefox
 # choco install GoogleChrome
 # choco install AndroidStudio
+# choco install libreoffice-fresh
 # choco install visualstudio-installer
 choco install visualstudio2026buildtools
-# choco install visualstudio2026-workload-nativedesktop
-# choco install libreoffice-fresh
+# Install the Desktop development with C++ workload
+# directly with the Build Tools package using `--add`
+# choco install visualstudio2026buildtools `
+#   --package-parameters "--add Microsoft.VisualStudio.Workload.NativeDesktop --includeRecommended"
+
+# To install the Desktop development with C++ workload for
+# Visual Studio 2026 Build Tools, specify the product ID
+# and channel for the Build Tools installation, as the
+# workload package defaults to Visual Studio IDEs (Enterprise, Professional, Community)
+# choco install visualstudio2026-workload-nativedesktop `
+#   --package-parameters "--productId Microsoft.VisualStudio.Product.BuildTools --channelId VisualStudio.18.Release"
 
 # choco install geforce-experience
 # choco install gimp
@@ -73,6 +83,13 @@ choco install visualstudio2026buildtools
 #   --add Microsoft.VisualStudio.Workload.NativeDesktop ^
 #   --includeRecommended ^
 #   --removeOos true
+
+# & "C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.exe" modify `
+# --installPath "C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools" `
+# --add Microsoft.VisualStudio.Workload.NativeDesktop `
+# --includeRecommended `
+# --norestart `
+# --quiet
 
 # ----------------------------------------
 
