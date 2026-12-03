@@ -65,6 +65,8 @@ choco install Firefox
 # choco install rsvg-convert
 # choco install vlc.install
 
+# ----------------------------------------
+
 # Install Desktop development with C++ workload
 # using Visual Studio Installer CLI
 # vs_buildtools.exe --quiet --wait --norestart ^
@@ -137,14 +139,19 @@ Install-Module PSReadLine -Repository PSGallery -Scope CurrentUser -Force
 # # Check for Windows updates
 # Get-WindowsUpdate
 # # Install Windows updates
-# Install-WindowsUpdate -AcceptAll -AutoReboot # -IgnoreReboot
+# Install-WindowsUpdate -IgnoreUserInput -IgnoreReboot -AcceptAll # -AutoReboot
 
 # ----------------------------------------
 
-# Check for updates to Microsoft Store installed apps
+# # Check for updates to Microsoft Store installed apps
 # store updates
-# Update Microsoft Store installed apps
+# # Update Microsoft Store installed apps
 # store updates --apply
+
+# # Update Windows Store apps. This doesn't get all, but gets most.
+# function Update-WindowsStore() {
+#   Get-CimInstance -Namespace "Root\cimv2\mdm\dmmap" -ClassName "MDM_EnterpriseModernAppManagement_AppManagement01" | Invoke-CimMethod -MethodName UpdateScanMethod
+# }
 
 # ----------------------------------------
 
