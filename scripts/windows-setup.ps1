@@ -55,7 +55,7 @@ choco install Firefox
 # choco install GoogleChrome
 # choco install AndroidStudio
 # choco install visualstudio-installer
-# choco install visualstudio2026buildtools
+choco install visualstudio2026buildtools
 # choco install visualstudio2026-workload-nativedesktop
 # choco install libreoffice-fresh
 
