@@ -257,6 +257,7 @@ Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Console\Tru
 
 # Console utilities
 scoop install bat
+# scoop install bottom
 # scoop install glow
 # scoop install gping
 scoop install less
@@ -309,17 +310,25 @@ scoop install flutter
 # scoop install ruby
 # scoop install rustup
 
+# Database tools
+# scoop install mysql-lts
+# scoop install mysql-workbench
+# scoop install sqlite
+# scoop install sqlitestudio
+
 # Development tools
+# scoop install fvm
 # scoop install gradle
 # scoop install maven
 # scoop install msys2
-# scoop install mysql-workbench
+# scoop install pnpm
 scoop install yarn
 
 # Git Tools
 # scoop install delta
 # scoop install diff-so-fancy
 # scoop install gh
+# scoop install git-open
 # scoop install hub
 # scoop install lazygit
 # scoop install onefetch
@@ -331,25 +340,39 @@ scoop install snappy-driver-installer-origin
 # Applications
 # scoop install greenshot
 # scoop install harmonoid
-scoop install postman
 # scoop install libreoffice
+scoop install postman
+# scoop install qbittorrent
+# scoop install spotify
+# scoop install sumatrapdf
+# scoop install treesize-free
+# scoop install unigetui
+# scoop install windirstat
 
 # azure-cli
-# bottom
 # cpufetch
 # duf
 # dust
 # fd
 # ffmpeg
-# fvm
 # imagemagick
 # jq
 # macchina
 # musikcube
-# mysql-lts
 # neovim
 # pipes-rs
-# pnpm
+# procs
+# ripgrep
+# rufus
+# speccy
+# speedtest-cli
+# tokei
+# topgrade
+# tracker
+# wget
+# winfetch
+# xh
+# youtube-dl
 
 # ----------------------------------------
 
