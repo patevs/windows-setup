@@ -451,6 +451,22 @@ code --install-extension editorconfig.editorconfig
 
 # ----------------------------------------
 
+# Android Command Line Tools
+# scoop install android-clt
+
+# List available Android SDK packages
+# sdkmanager --list
+
+# Use the `sdkmanager` (included in `android-clt`) to install
+# the SDK components, such as platform tools, the Android SDK
+# platform, and build tools
+# sdkmanager "platform-tools"
+# sdkmanager "platforms;android-33"
+# sdkmanager "build-tools;33.0.3"
+
+# Accept the Android SDK licenses
+# flutter doctor --android-licenses
+
 # Install Android SDK, platforms, build-tools,
 # and platform-tools using Android Command Line Tools
 # sdkmanager "platform-tools" \
