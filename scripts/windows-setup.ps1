@@ -195,6 +195,7 @@ scoop install scoop-completion
 # Invoke-Expression "$(scoop prefix scoop-completion)\add-profile-content.ps1"
 
 # Text editors and IDEs
+# scoop install neovim
 scoop install notepadplusplus
 # Add Notepad++ as a context menu option by running:
 # Invoke-Expression "$(scoop prefix notepadplusplus)\install-context.reg"
@@ -256,8 +257,12 @@ Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Console\Tru
 # ----------------------------------------
 
 # Console utilities
+# scoop install cpufetch
 scoop install bat
 # scoop install bottom
+# scoop install duf
+# scoop install dust
+# scoop install fd
 # scoop install glow
 # scoop install gping
 scoop install less
@@ -329,6 +334,7 @@ scoop install yarn
 # scoop install diff-so-fancy
 # scoop install gh
 # scoop install git-open
+# scoop install github
 # scoop install hub
 # scoop install lazygit
 # scoop install onefetch
@@ -343,6 +349,8 @@ scoop install snappy-driver-installer-origin
 # scoop install libreoffice
 scoop install postman
 # scoop install qbittorrent
+# scoop install rufus
+# scoop install speccy
 # scoop install spotify
 # scoop install sumatrapdf
 # scoop install treesize-free
@@ -350,21 +358,14 @@ scoop install postman
 # scoop install windirstat
 
 # azure-cli
-# cpufetch
-# duf
-# dust
-# fd
 # ffmpeg
 # imagemagick
 # jq
 # macchina
 # musikcube
-# neovim
 # pipes-rs
 # procs
 # ripgrep
-# rufus
-# speccy
 # speedtest-cli
 # tokei
 # topgrade
