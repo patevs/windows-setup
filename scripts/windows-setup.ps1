@@ -172,14 +172,14 @@ Install-Module PSReadLine -Repository PSGallery -Scope CurrentUser -Force
 
 # ----------------------------------------
 
-# Add scoop buckets
+# Add Scoop Buckets
 scoop bucket add extras
 scoop bucket add versions
 scoop bucket add nonportable
 scoop bucket add nerd-fonts
 scoop bucket add java
 
-# Scoop utilities
+# Scoop Utilities
 scoop install sudo
 scoop install gsudo
 scoop install 7zip
@@ -194,7 +194,7 @@ scoop install scoop-completion
 # Run following command to add scoop-completion to Powershell profile:
 # Invoke-Expression "$(scoop prefix scoop-completion)\add-profile-content.ps1"
 
-# Text editors and IDEs
+# Text Editors and IDEs
 # scoop install neovim
 scoop install notepadplusplus
 # Add Notepad++ as a context menu option by running:
@@ -256,7 +256,7 @@ Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Console\Tru
 
 # ----------------------------------------
 
-# Console utilities
+# Console Utilities
 # scoop install cpufetch
 scoop install bat
 # scoop install bottom
@@ -265,15 +265,22 @@ scoop install bat
 # scoop install fd
 # scoop install glow
 # scoop install gping
+# scoop install jq
 scoop install less
 scoop install lsd
+# scoop install macchina
+# scoop install procs
+# scoop install ripgrep
 scoop install s
+# scoop install speedtest-cli
 scoop install terminal-icons
+# scoop install tokei
+# scoop install topgrade
 # scoop install yazi
 
 # ----------------------------------------
 
-# Configure scoop
+# Configure Scoop
 scoop config aria2-enabled true
 scoop config cat_style default
 scoop config use_lessmsi true
@@ -315,13 +322,14 @@ scoop install flutter
 # scoop install ruby
 # scoop install rustup
 
-# Database tools
+# Database Tools
 # scoop install mysql-lts
 # scoop install mysql-workbench
 # scoop install sqlite
 # scoop install sqlitestudio
 
-# Development tools
+# Development Tools
+# scoop install air
 # scoop install fvm
 # scoop install gradle
 # scoop install maven
@@ -341,34 +349,31 @@ scoop install yarn
 
 # System Utilities
 scoop install bulk-crap-uninstaller
+# scoop install fluentcleaner
 scoop install snappy-driver-installer-origin
 
 # Applications
 # scoop install greenshot
-# scoop install harmonoid
 # scoop install libreoffice
 scoop install postman
 # scoop install qbittorrent
+# scoop install responsively
 # scoop install rufus
 # scoop install speccy
-# scoop install spotify
 # scoop install sumatrapdf
 # scoop install treesize-free
 # scoop install unigetui
 # scoop install windirstat
 
+# Music Applications
+# scoop install harmonoid
+# scoop install musikcube
+# scoop install spotify
+
 # azure-cli
 # ffmpeg
 # imagemagick
-# jq
-# macchina
-# musikcube
 # pipes-rs
-# procs
-# ripgrep
-# speedtest-cli
-# tokei
-# topgrade
 # tracker
 # wget
 # winfetch
