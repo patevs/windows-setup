@@ -276,7 +276,11 @@ scoop install s
 scoop install terminal-icons
 # scoop install tokei
 # scoop install topgrade
+# scoop install wget
+# scoop install winfetch
+# scoop install xh
 # scoop install yazi
+# scoop install youtube-dl
 
 # ----------------------------------------
 
@@ -330,6 +334,7 @@ scoop install flutter
 
 # Development Tools
 # scoop install air
+# scoop install fnm
 # scoop install fvm
 # scoop install gradle
 # scoop install maven
@@ -375,10 +380,6 @@ scoop install postman
 # imagemagick
 # pipes-rs
 # tracker
-# wget
-# winfetch
-# xh
-# youtube-dl
 
 # ----------------------------------------
 
