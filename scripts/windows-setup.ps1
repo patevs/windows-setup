@@ -441,6 +441,7 @@ code --install-extension vscode-icons-team.vscode-icons
 # Extensions
 code --install-extension aaron-bond.better-comments
 code --install-extension editorconfig.editorconfig
+code --install-extension oderwat.indent-rainbow
 code --install-extension riussi.code-stats-vscode
 code --install-extension WakaTime.vscode-wakatime
 
