@@ -432,13 +432,16 @@ npm install --global npm-check-updates
 
 # ----------------------------------------
 
-# VS Code extensions
+# VS Code Extensions
 
+# Color and File Icon themes
 code --install-extension dracula-theme.theme-dracula
 code --install-extension vscode-icons-team.vscode-icons
-code --install-extension WakaTime.vscode-wakatime
-code --install-extension riussi.code-stats-vscode
+
+# Extensions
 code --install-extension editorconfig.editorconfig
+code --install-extension riussi.code-stats-vscode
+code --install-extension WakaTime.vscode-wakatime
 
 # aaron-bond.better-comments
 # alefragnani.project-manager
