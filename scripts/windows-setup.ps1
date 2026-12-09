@@ -335,6 +335,7 @@ scoop install flutter
 # scoop install fnm
 # scoop install fvm
 # scoop install gradle
+# scoop install hugo-extended
 # scoop install maven
 # scoop install msys2
 # scoop install pnpm
@@ -369,16 +370,21 @@ scoop install postman
 # scoop install responsively
 # scoop install rufus
 # scoop install speccy
-# scoop install sumatrapdf
 # scoop install treesize-free
 # scoop install unigetui
 # scoop install windirstat
+
+# PDF Readers
+# scoop install foxit-pdf-reader
+# scoop install pdfgear
+# scoop install sumatrapdf
 
 # Music Applications
 # scoop install harmonoid
 # scoop install musikcube
 # scoop install spotify
 
+# Miscellaneous
 # azure-cli
 # ffmpeg
 # imagemagick
