@@ -290,7 +290,7 @@ scoop config use_git_history true
 
 # ----------------------------------------
 
-# Programming languages and SDKs
+# Programming Languages and SDKs
 
 # Python 2
 # scoop install python27
@@ -320,6 +320,7 @@ scoop install openjdk17
 scoop install go
 scoop install perl
 scoop install flutter
+# scoop install php
 # scoop install ruby
 # scoop install rustup
 
@@ -332,6 +333,7 @@ scoop install flutter
 
 # Development Tools
 # scoop install air
+# scoop install composer
 # scoop install fnm
 # scoop install fvm
 # scoop install gradle
@@ -363,6 +365,7 @@ scoop install bulk-crap-uninstaller
 scoop install snappy-driver-installer-origin
 
 # Applications
+# scoop install gimp
 # scoop install greenshot
 # scoop install libreoffice
 scoop install postman
@@ -372,6 +375,7 @@ scoop install postman
 # scoop install speccy
 # scoop install treesize-free
 # scoop install unigetui
+# scoop install vlc
 # scoop install windirstat
 
 # PDF Readers
