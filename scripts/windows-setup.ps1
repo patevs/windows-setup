@@ -347,7 +347,7 @@ scoop install yarn
 # scoop install delta
 # scoop install diff-so-fancy
 # scoop install gh
-# scoop install git-open
+scoop install git-open
 # scoop install github
 # scoop install hub
 # scoop install lazygit
