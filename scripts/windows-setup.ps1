@@ -367,6 +367,7 @@ scoop install snappy-driver-installer-origin
 # Applications
 # scoop install gimp
 # scoop install greenshot
+# scoop install inkscape
 # scoop install libreoffice
 scoop install postman
 # scoop install qbittorrent
