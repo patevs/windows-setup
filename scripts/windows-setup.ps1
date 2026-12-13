@@ -259,6 +259,7 @@ Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Console\Tru
 # Console Utilities
 scoop install bat
 # scoop install bottom
+# scoop install broot
 # scoop install duf
 # scoop install dust
 # scoop install fd
@@ -267,6 +268,7 @@ scoop install bat
 # scoop install jq
 scoop install less
 scoop install lsd
+# scoop install mcat
 # scoop install procs
 # scoop install ripgrep
 scoop install s
@@ -378,6 +380,7 @@ scoop install postman
 # scoop install unigetui
 # scoop install vlc
 # scoop install windirstat
+# scoop install wordcraft
 
 # PDF Readers
 # scoop install foxit-pdf-reader
@@ -385,6 +388,7 @@ scoop install postman
 # scoop install sumatrapdf
 
 # Music Applications
+# scoop install dopamine
 # scoop install harmonoid
 # scoop install musikcube
 # scoop install spotify
