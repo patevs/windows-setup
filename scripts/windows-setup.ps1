@@ -360,6 +360,13 @@ scoop install git-open
 # scoop install macchina
 # scoop install winfetch
 
+# AI Tools
+# scoop install antigravity-cli
+# scoop install chatgpt
+# scoop install copilot-cli
+# scoop install models
+# scoop install ollama
+
 # System Utilities
 scoop install bulk-crap-uninstaller
 # scoop install fluentcleaner
@@ -367,6 +374,7 @@ scoop install bulk-crap-uninstaller
 scoop install snappy-driver-installer-origin
 
 # Applications
+# scoop install draw.io
 # scoop install gimp
 # scoop install greenshot
 # scoop install inkscape
