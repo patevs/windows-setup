@@ -349,6 +349,7 @@ scoop install yarn
 # scoop install delta
 # scoop install diff-so-fancy
 # scoop install gh
+# scoop install git-graph
 scoop install git-open
 # scoop install github
 # scoop install hub
@@ -367,6 +368,9 @@ scoop install bulk-crap-uninstaller
 scoop install snappy-driver-installer-origin
 
 # Applications
+# scoop install draw.io
+# scoop install figma
+# scoop install files-np
 # scoop install gimp
 # scoop install greenshot
 # scoop install inkscape
