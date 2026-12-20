@@ -361,6 +361,13 @@ scoop install git-open
 # scoop install macchina
 # scoop install winfetch
 
+# AI Tools
+# scoop install antigravity-cli
+# scoop install chatgpt
+# scoop install copilot-cli
+# scoop install models
+# scoop install ollama
+
 # System Utilities
 scoop install bulk-crap-uninstaller
 # scoop install fluentcleaner
@@ -486,6 +493,13 @@ code --install-extension WakaTime.vscode-wakatime
 
 # ----------------------------------------
 
+# Android Command Line Tools - sdkmanager
+# https://developer.android.com/tools/sdkmanager
+
+# Android CLI
+# https://developer.android.com/tools/agents/android-cli
+# https://developer.android.com/tools/agents/android-cli/commands/sdk
+
 # Android Command Line Tools
 # scoop install android-clt
 
@@ -498,6 +512,12 @@ code --install-extension WakaTime.vscode-wakatime
 # sdkmanager "platform-tools"
 # sdkmanager "platforms;android-33"
 # sdkmanager "build-tools;33.0.3"
+
+# Update installed packages
+# sdkmanager --update
+
+# Accept Android licenses
+# sdkmanager --licenses
 
 # Accept the Android SDK licenses
 # flutter doctor --android-licenses
