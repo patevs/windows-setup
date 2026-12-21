@@ -446,6 +446,7 @@ npm install --global npm-check-updates
 # npm install --global licensed
 # npm install --global lighthouse
 # npm install --global monjs
+# npm install --global neohtop-cli
 # npm install --global npm-check
 # npm install --global ntl
 # npm install --global open-cli
