@@ -100,6 +100,7 @@ git config --global user.email "ppevans11@gmail.com"
 git config --global color.ui true
 git config --global core.editor "code --wait"   # VS Code
 git config --global core.pager "diff-so-fancy | less --tabs=4 -RFX"
+# git config --global core.longpaths true
 # git config --global interactive.diffFilter "diff-so-fancy --patch"
 # git config --global init.defaultBranch main
 # git config --global alias.st status
