@@ -196,6 +196,8 @@ scoop install scoop-completion
 # Invoke-Expression "$(scoop prefix scoop-completion)\add-profile-content.ps1"
 
 # Text Editors and IDEs
+# scoop install edit
+# scoop install fresh
 # scoop install neovim
 scoop install notepadplusplus
 # Add Notepad++ as a context menu option by running:
@@ -273,6 +275,8 @@ scoop install lsd
 # scoop install procs
 # scoop install ripgrep
 scoop install s
+# scoop install scooter
+# scoop install scrcpy
 # scoop install speedtest-cli
 scoop install terminal-icons
 # scoop install tokei
@@ -365,9 +369,11 @@ scoop install git-open
 # AI Tools
 # scoop install antigravity-cli
 # scoop install chatgpt
+# scoop install claude
 # scoop install copilot-cli
 # scoop install models
 # scoop install ollama
+# scoop install skills-manager
 
 # System Utilities
 scoop install bulk-crap-uninstaller
