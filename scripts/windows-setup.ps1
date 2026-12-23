@@ -272,11 +272,13 @@ scoop install bat
 scoop install less
 scoop install lsd
 # scoop install mcat
+# scoop install mole
 # scoop install procs
 # scoop install ripgrep
 scoop install s
 # scoop install scooter
 # scoop install scrcpy
+# scoop install single-file-cli
 # scoop install speedtest-cli
 scoop install terminal-icons
 # scoop install tokei
@@ -373,6 +375,7 @@ scoop install git-open
 # scoop install copilot-cli
 # scoop install models
 # scoop install ollama
+# scoop install opencode
 # scoop install skills-manager
 
 # System Utilities
@@ -412,11 +415,12 @@ scoop install postman
 # scoop install spotify
 
 # Miscellaneous
-# azure-cli
-# ffmpeg
-# imagemagick
-# pipes-rs
-# tracker
+# scoop install azure-cli
+# scoop install ffmpeg
+# scoop install imagemagick
+# scoop install pipes-rs
+# scoop install terminal-parrot
+# scoop install tracker
 
 # ----------------------------------------
 
